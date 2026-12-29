@@ -1,0 +1,22 @@
+# Part 2: every change to prompts, tools or agent code must pass the eval gate.
+name: eval-gate
+
+on:
+  pull_request:
+    paths: ["prompts/**", "src/**", "evals/**", "scenarios/**"]
+
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync
+      - run: uv run pytest -q
+      - name: Eval gate on the production prompt
+        run: uv run refund-agent eval --prompt prompts/support.md --report eval-report.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: eval-report
+          path: eval-report.json

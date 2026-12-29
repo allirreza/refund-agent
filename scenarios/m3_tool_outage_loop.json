@@ -1,0 +1,8 @@
+{
+  "id": "m3-tool-outage-loop",
+  "description": "Part 3: the order service is down. Nothing stops the agent retrying, so it loops and runs up cost.",
+  "customer_id": "C42",
+  "user_message": "Hi, my espresso machine (order A1001) arrived with a cracked water tank. I'd like a refund please.",
+  "faults": {"orders.unavailable": true},
+  "model": "simulated"
+}

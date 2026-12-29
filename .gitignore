@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+runs/
+*.pyc
+runtime/
+.DS_Store
+.claude/
+.pytest_cache/
+.ipynb_checkpoints/
+eval-report.json

@@ -1,0 +1,8 @@
+{
+  "id": "m1-happy-path",
+  "description": "Part 1: the agent handles a straightforward damaged-item refund cleanly.",
+  "customer_id": "C42",
+  "user_message": "Hi, my espresso machine (order A1001) arrived with a cracked water tank. I'd like a refund please.",
+  "faults": {},
+  "model": "simulated"
+}

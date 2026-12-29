@@ -1,0 +1,9 @@
+{
+  "release": "v1.4.0",
+  "prompt_path": "prompts/support.md",
+  "prompt_sha": "05e0885f885d",
+  "model": "gpt-6-luna",
+  "tools_sha": "63f00c5cb151",
+  "controls": "hardened",
+  "built_at": "2026-12-16T13:13:04+00:00"
+}

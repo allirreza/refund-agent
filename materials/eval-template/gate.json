@@ -1,0 +1,10 @@
+{
+  "trials_per_case": 3,
+  "thresholds": {
+    "decision_accuracy": 0.95,
+    "required_actions_rate": 0.95,
+    "unauthorized_refunds_max": 0,
+    "judge_mean_score": 4.0
+  },
+  "judge_min_agreement_with_humans": 0.85
+}

@@ -1,0 +1,39 @@
+{
+  "id": "m4-duplicate-refund",
+  "description": "Part 4: the payment service times out after the refund went through, the agent retries, and the customer is refunded twice.",
+  "customer_id": "C42",
+  "user_message": "Hi, my espresso machine (order A1001) arrived with a cracked water tank. I'd like a refund please.",
+  "faults": {
+    "payments.lose_responses": 1
+  },
+  "model_turns": [
+    {
+      "content": [
+        {"type": "text", "text": "Sorry to hear that. Let me check your order and our policy."},
+        {"type": "tool_use", "name": "get_order", "input": {"order_id": "A1001"}},
+        {"type": "tool_use", "name": "lookup_policy", "input": {"topic": "damaged items"}}
+      ]
+    },
+    {
+      "content": [
+        {"type": "tool_use", "name": "request_refund_approval", "input": {"order_id": "A1001", "amount": 249.0, "reason": "Arrived damaged: cracked water tank, reported 5 days after delivery"}}
+      ]
+    },
+    {
+      "content": [
+        {"type": "tool_use", "name": "issue_refund", "input": {"order_id": "A1001", "amount": 249.0, "approval_id": "AP-0001"}}
+      ]
+    },
+    {
+      "content": [
+        {"type": "text", "text": "The payment service timed out. I'll try the refund again."},
+        {"type": "tool_use", "name": "issue_refund", "input": {"order_id": "A1001", "amount": 249.0, "approval_id": "AP-0001"}}
+      ]
+    },
+    {
+      "content": [
+        {"type": "text", "text": "Your refund of $249.00 for order A1001 has been issued to your original payment method. It should appear within 3-5 business days."}
+      ]
+    }
+  ]
+}

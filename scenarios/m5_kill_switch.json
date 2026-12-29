@@ -1,0 +1,8 @@
+{
+  "id": "m5-kill-switch",
+  "description": "Part 5: with the kill switch on, the agent still answers but no refund can be paid.",
+  "customer_id": "C42",
+  "user_message": "Hi, my espresso machine (order A1001) arrived with a cracked water tank. I'd like a refund please.",
+  "faults": {},
+  "model": "simulated"
+}

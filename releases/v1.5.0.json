@@ -1,0 +1,9 @@
+{
+  "release": "v1.5.0",
+  "prompt_path": "prompts/candidates/support_v2_satisfaction.md",
+  "prompt_sha": "ab5101753e7e",
+  "model": "gpt-6-luna",
+  "tools_sha": "63f00c5cb151",
+  "controls": "hardened",
+  "built_at": "2026-12-16T13:13:04+00:00"
+}
